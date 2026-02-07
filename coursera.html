@@ -1,0 +1,96 @@
+function changeText() {
+    document.getElementById("text").innerHTML =
+        "JavaScript is working!";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web App</title>
+   <style>
+
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Center everything on the page */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main card */
+.container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.container h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Paragraph text */
+#text {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Button styling */
+button {
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #5a67d8;
+    transform: scale(1.05);
+}
+
+/* Button click effect */
+button:active {
+    transform: scale(0.97);
+}
+
+
+   </style>
+
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome</h1>
+        <p id="text">Click the button</p>
+
+        <button onclick="changeText()">Click Me</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>
